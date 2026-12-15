@@ -1,20 +1,44 @@
+# AI検索・回答エンジンのクローラーを明示的に許可します（AEO）
 User-agent: *
 Allow: /
 
-# Allow AI crawlers
 User-agent: GPTBot
 Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
 User-agent: ChatGPT-User
 Allow: /
-User-agent: Google-Extended
+
+User-agent: ClaudeBot
 Allow: /
-User-agent: Claude-Web
+
+User-agent: Claude-User
 Allow: /
+
 User-agent: anthropic-ai
 Allow: /
+
 User-agent: PerplexityBot
 Allow: /
-User-agent: YouBot
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: Meta-ExternalAgent
+Allow: /
+
+User-agent: Amazonbot
 Allow: /
 
 Sitemap: https://nasu.meteora-cs.com/sitemap.xml

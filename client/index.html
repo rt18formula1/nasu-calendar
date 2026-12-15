@@ -7,7 +7,7 @@
       name="viewport"
       content="width=device-width, initial-scale=1.0, maximum-scale=1" />
     <title>ゆる学徒公開カレンダー - ゆる学徒界隈の動画公開スケジュール</title>
-    <meta name="description" content="株式会社pedanticの動画投稿スケジュールを確認・共有できるカレンダー配布サイト。ゆる学徒界隈のラジオの動画公開スケジュールを一覧で確認できます。" />
+    <meta name="description" content="ゆる学徒公開カレンダーは、ゆる学徒界隈／株式会社pedantic関連チャンネルの動画公開スケジュールを一覧で確認できる非公式ファンカレンダーです。Googleカレンダーで配信スケジュールを共有でき、自分のGoogleカレンダーにも追加できます。公式サイトではありません。" />
     <meta name="keywords" content="ゆる学徒, pedantic, カレンダー, 動画, ラジオ, スケジュール, ゆる哲学ラジオ, ゆる言語学ラジオ, ゆる天文学ラジオ" />
     <meta name="author" content="rt18_formula1" />
     <meta name="robots" content="index, follow" />
@@ -17,7 +17,7 @@
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://nasu.meteora-cs.com/" />
     <meta property="og:title" content="ゆる学徒公開カレンダー - ゆる学徒界隈の動画公開スケジュール" />
-    <meta property="og:description" content="株式会社pedanticの動画投稿スケジュールを確認・共有できるカレンダー配布サイト。ゆる学徒界隈のラジオの動画公開スケジュールを一覧で確認できます。" />
+    <meta property="og:description" content="ゆる学徒公開カレンダーは、ゆる学徒界隈／株式会社pedantic関連チャンネルの動画公開スケジュールを一覧で確認できる非公式ファンカレンダーです。Googleカレンダーで配信スケジュールを共有でき、自分のGoogleカレンダーにも追加できます。公式サイトではありません。" />
     <meta property="og:image" content="https://nasu.meteora-cs.com/favicon.png" />
     <meta property="og:locale" content="ja_JP" />
     
@@ -25,7 +25,7 @@
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:url" content="https://nasu.meteora-cs.com/" />
     <meta name="twitter:title" content="ゆる学徒公開カレンダー - ゆる学徒界隈の動画公開スケジュール" />
-    <meta name="twitter:description" content="株式会社pedanticの動画投稿スケジュールを確認・共有できるカレンダー配布サイト。ゆる学徒界隈のラジオの動画公開スケジュールを一覧で確認できます。" />
+    <meta name="twitter:description" content="ゆる学徒公開カレンダーは、ゆる学徒界隈／株式会社pedantic関連チャンネルの動画公開スケジュールを一覧で確認できる非公式ファンカレンダーです。Googleカレンダーで配信スケジュールを共有でき、自分のGoogleカレンダーにも追加できます。公式サイトではありません。" />
     <meta name="twitter:image" content="https://nasu.meteora-cs.com/favicon.png" />
     
     <link rel="icon" type="image/png" href="/favicon.png" />
@@ -36,24 +36,123 @@
     
     <!-- Structured Data (JSON-LD) -->
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
+      "@type": "Organization",
+      "@id": "https://nasu.meteora-cs.com/#organization",
+      "name": "Meteora CS",
+      "url": "https://meteora-cs.com/",
+      "email": "support@meteora-cs.com"
+    },
+    {
       "@type": "WebSite",
+      "@id": "https://nasu.meteora-cs.com/#website",
       "name": "ゆる学徒公開カレンダー",
       "url": "https://nasu.meteora-cs.com/",
-      "description": "株式会社pedanticの動画投稿スケジュールを確認・共有できるカレンダー配布サイト",
-      "author": {
-        "@type": "Person",
-        "name": "rt18_formula1"
-      },
-      "inLanguage": "ja"
+      "inLanguage": "ja",
+      "description": "ゆる学徒公開カレンダーは、ゆる学徒界隈／株式会社pedantic関連チャンネルの動画公開スケジュールを一覧で確認できる非公式ファンカレンダーです。Googleカレンダーで配信スケジュールを共有でき、自分のGoogleカレンダーにも追加できます。公式サイトではありません。",
+      "publisher": {
+        "@id": "https://nasu.meteora-cs.com/#organization"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://nasu.meteora-cs.com/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "ゆる学徒公開カレンダーとは何ですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ゆる学徒界隈／株式会社pedantic関連チャンネルの動画公開スケジュールを示す、ファンが運営する非公式カレンダーです。週間スケジュールの一覧表示と、Googleカレンダーへの追加ができます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "公式サイトですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "いいえ。ファンが運営する非公式ファンサイトです。株式会社pedanticおよび各チャンネルの公式サイトではありません。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "どのチャンネルのスケジュールが見られますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ゆる哲学ラジオ、ゆる言語学ラジオ、ゆる天文学ラジオ、ゆる民俗学ラジオ、ゆるコンピュータ科学ラジオ、ゆる音楽学ラジオ、ゆる学徒カフェ、博士と道化師、積読チャンネル、煩悩どこまでも、白黒つけない会議、歌舞伎町にかぶりつけ!、株式会社pedanticなど、ゆる学徒界隈のチャンネルが対象です。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "自分のGoogleカレンダーに追加できますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "はい。サイト上の追加リンクやカレンダーIDのコピー機能を使って、自分のGoogleカレンダーに配信スケジュールを追加できます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ライブ配信やイベントも載っていますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "動画公開スケジュールが中心です。ライブ配信やイベントまでは追加できない場合があります。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "問い合わせ先はどこですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "このサイトに関するお問い合わせは support@meteora-cs.com までお願いします。非公式ファンサイトのため、株式会社pedanticへこのサイトについて問い合わせしないでください。"
+          }
+        }
+      ]
     }
-    </script>
+  ]
+}
+ </script>
   </head>
 
   <body>
     <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
+       <section aria-label="ゆる学徒公開カレンダーについて" style="background:#ffffff;color:#262626;font-family:sans-serif;line-height:1.8;font-size:15px">
+      <div style="max-width:760px;margin:0 auto;padding:40px 20px 8px">
+        <h2 style="font-size:20px;margin:0 0 12px;color:#1f2937">ゆる学徒公開カレンダーとは</h2>
+        <p style="margin:0 0 24px">ゆる学徒公開カレンダーは、ゆる学徒界隈／株式会社pedantic関連チャンネルの動画公開スケジュールを一覧で確認できる非公式ファンカレンダーです。Googleカレンダーで配信スケジュールを共有でき、自分のGoogleカレンダーにも追加できます。公式サイトではありません。このサイトに関するお問い合わせは support@meteora-cs.com までお願いします。株式会社pedanticへこのサイトについて問い合わせしないでください。</p>
+        <h2 style="font-size:20px;margin:0 0 8px;color:#1f2937">よくある質問</h2>
+        <details style="border-top:1px solid #e5e7eb;padding:12px 0">
+          <summary style="cursor:pointer;font-weight:700">ゆる学徒公開カレンダーとは何ですか？</summary>
+          <p style="margin:8px 0 0;color:#525252">ゆる学徒界隈／株式会社pedantic関連チャンネルの動画公開スケジュールを示す、ファンが運営する非公式カレンダーです。週間スケジュールの一覧表示と、Googleカレンダーへの追加ができます。</p>
+        </details>
+        <details style="border-top:1px solid #e5e7eb;padding:12px 0">
+          <summary style="cursor:pointer;font-weight:700">公式サイトですか？</summary>
+          <p style="margin:8px 0 0;color:#525252">いいえ。ファンが運営する非公式ファンサイトです。株式会社pedanticおよび各チャンネルの公式サイトではありません。</p>
+        </details>
+        <details style="border-top:1px solid #e5e7eb;padding:12px 0">
+          <summary style="cursor:pointer;font-weight:700">どのチャンネルのスケジュールが見られますか？</summary>
+          <p style="margin:8px 0 0;color:#525252">ゆる哲学ラジオ、ゆる言語学ラジオ、ゆる天文学ラジオ、ゆる民俗学ラジオ、ゆるコンピュータ科学ラジオ、ゆる音楽学ラジオ、ゆる学徒カフェ、博士と道化師、積読チャンネル、煩悩どこまでも、白黒つけない会議、歌舞伎町にかぶりつけ!、株式会社pedanticなど、ゆる学徒界隈のチャンネルが対象です。</p>
+        </details>
+        <details style="border-top:1px solid #e5e7eb;padding:12px 0">
+          <summary style="cursor:pointer;font-weight:700">自分のGoogleカレンダーに追加できますか？</summary>
+          <p style="margin:8px 0 0;color:#525252">はい。サイト上の追加リンクやカレンダーIDのコピー機能を使って、自分のGoogleカレンダーに配信スケジュールを追加できます。</p>
+        </details>
+        <details style="border-top:1px solid #e5e7eb;padding:12px 0">
+          <summary style="cursor:pointer;font-weight:700">ライブ配信やイベントも載っていますか？</summary>
+          <p style="margin:8px 0 0;color:#525252">動画公開スケジュールが中心です。ライブ配信やイベントまでは追加できない場合があります。</p>
+        </details>
+        <details style="border-top:1px solid #e5e7eb;padding:12px 0">
+          <summary style="cursor:pointer;font-weight:700">問い合わせ先はどこですか？</summary>
+          <p style="margin:8px 0 0;color:#525252">このサイトに関するお問い合わせは support@meteora-cs.com までお願いします。非公式ファンサイトのため、株式会社pedanticへこのサイトについて問い合わせしないでください。</p>
+        </details>
+      </div>
+      <footer style="padding:24px 20px 40px;text-align:center;font-size:14px;color:#525252">
+        お問い合わせ：<a href="mailto:support@meteora-cs.com" style="color:#1f2937;font-weight:700">support@meteora-cs.com</a>
+      </footer>
+    </section>
+ <script type="module" src="/src/main.tsx"></script>
     <script>
       (function () {
         var key = 'meteora-domain-change-banner:nasu';
