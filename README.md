@@ -151,11 +151,12 @@ pedantic-calendar-site/
 - これは非公式のゆる学徒界隈のラジオの動画公開スケジュールカレンダーです
 - ライブ配信やイベントまでは追加できません
 - ファンが運営するサイトなので、株式会社pedanticに問い合わせするのはおやめください
-- お問い合わせはSNS（X: [@rt18_yurugakuto](https://x.com/rt18_yurugakuto)）までお願いします
+- お問い合わせは support@meteora-cs.com またはSNS（X: [@rt18_yurugakuto](https://x.com/rt18_yurugakuto)）までお願いします
 
 
 ## 📞 お問い合わせ
 
+- メール: support@meteora-cs.com
 - X: [@rt18_yurugakuto](https://x.com/rt18_yurugakuto)
 - Instagram: [rt18_formula1](https://instagram.com/rt18_formula1)
 - Official Web Site: [rt18_formula1](https://rt18-formula1-offical-site.vercel.app)

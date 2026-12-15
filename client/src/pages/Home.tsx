@@ -506,6 +506,12 @@ export default function Home() {
                 Instagram: rt18_formula1
               </a>
               <a
+                href="mailto:support@meteora-cs.com"
+                className="text-slate-300 hover:text-white transition-colors"
+              >
+                support@meteora-cs.com
+              </a>
+              <a
                 href="https://github.com/rt18formula1/nasu-calendar"
                 target="_blank"
                 rel="noopener noreferrer"
@@ -523,7 +529,7 @@ export default function Home() {
               </a>
             </div>
             <p className="mt-4 text-xs text-slate-400">
-              ※お問い合わせはSNSまで
+              ※お問い合わせは support@meteora-cs.com またはSNSまで
             </p>
           </div>
         </div>
