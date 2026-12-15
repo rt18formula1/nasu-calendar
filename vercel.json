@@ -1,6 +1,17 @@
 {
   "redirects": [
     {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "nasu-calendar\\.vercel\\.app"
+        }
+      ],
+      "destination": "https://nasu.meteora-cs.com/",
+      "statusCode": 301
+    },
+    {
       "source": "/:path*",
       "has": [
         {
