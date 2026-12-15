@@ -1,4 +1,17 @@
 {
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "nasu-calendar\\.vercel\\.app"
+        }
+      ],
+      "destination": "https://nasu.meteora-cs.com/:path*",
+      "statusCode": 301
+    }
+  ],
   "buildCommand": "pnpm build",
   "outputDirectory": "dist/public",
   "installCommand": "pnpm install --ignore-scripts=false",

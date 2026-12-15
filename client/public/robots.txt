@@ -17,4 +17,4 @@ Allow: /
 User-agent: YouBot
 Allow: /
 
-Sitemap: https://yurugakuto-calendar.vercel.app/sitemap.xml
+Sitemap: https://nasu.meteora-cs.com/sitemap.xml

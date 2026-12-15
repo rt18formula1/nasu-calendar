@@ -11,22 +11,22 @@
     <meta name="keywords" content="ゆる学徒, pedantic, カレンダー, 動画, ラジオ, スケジュール, ゆる哲学ラジオ, ゆる言語学ラジオ, ゆる天文学ラジオ" />
     <meta name="author" content="rt18_formula1" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://yurugakuto-calendar.vercel.app/" />
+    <link rel="canonical" href="https://nasu.meteora-cs.com/" />
     
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://yurugakuto-calendar.vercel.app/" />
+    <meta property="og:url" content="https://nasu.meteora-cs.com/" />
     <meta property="og:title" content="ゆる学徒公開カレンダー - ゆる学徒界隈の動画公開スケジュール" />
     <meta property="og:description" content="株式会社pedanticの動画投稿スケジュールを確認・共有できるカレンダー配布サイト。ゆる学徒界隈のラジオの動画公開スケジュールを一覧で確認できます。" />
-    <meta property="og:image" content="https://yurugakuto-calendar.vercel.app/favicon.png" />
+    <meta property="og:image" content="https://nasu.meteora-cs.com/favicon.png" />
     <meta property="og:locale" content="ja_JP" />
     
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:url" content="https://yurugakuto-calendar.vercel.app/" />
+    <meta name="twitter:url" content="https://nasu.meteora-cs.com/" />
     <meta name="twitter:title" content="ゆる学徒公開カレンダー - ゆる学徒界隈の動画公開スケジュール" />
     <meta name="twitter:description" content="株式会社pedanticの動画投稿スケジュールを確認・共有できるカレンダー配布サイト。ゆる学徒界隈のラジオの動画公開スケジュールを一覧で確認できます。" />
-    <meta name="twitter:image" content="https://yurugakuto-calendar.vercel.app/favicon.png" />
+    <meta name="twitter:image" content="https://nasu.meteora-cs.com/favicon.png" />
     
     <link rel="icon" type="image/png" href="/favicon.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -40,7 +40,7 @@
       "@context": "https://schema.org",
       "@type": "WebSite",
       "name": "ゆる学徒公開カレンダー",
-      "url": "https://yurugakuto-calendar.vercel.app/",
+      "url": "https://nasu.meteora-cs.com/",
       "description": "株式会社pedanticの動画投稿スケジュールを確認・共有できるカレンダー配布サイト",
       "author": {
         "@type": "Person",
@@ -54,6 +54,29 @@
   <body>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
+    <script>
+      (function () {
+        var key = 'meteora-domain-change-banner:nasu';
+        try { if (localStorage.getItem(key)) return; } catch (e) {}
+        var banner = document.createElement('div');
+        banner.setAttribute('role', 'status');
+        banner.style.cssText = 'position:fixed;top:0;left:0;right:0;z-index:2147483647;background:#111827;color:#ffffff;padding:10px 48px 10px 16px;text-align:center;font:14px/1.5 sans-serif;box-shadow:0 2px 8px rgba(0,0,0,0.25)';
+        banner.textContent = 'nasu-calendar.vercel.appからnasu.meteora-cs.comに変更されました';
+        var close = document.createElement('button');
+        close.type = 'button';
+        close.setAttribute('aria-label', '閉じる');
+        close.textContent = '×';
+        close.style.cssText = 'position:absolute;right:8px;top:50%;transform:translateY(-50%);background:none;border:0;color:#ffffff;font-size:20px;line-height:1;cursor:pointer;padding:4px 8px';
+        close.onclick = function () {
+          try { localStorage.setItem(key, '1'); } catch (e) {}
+          document.body.style.paddingTop = '';
+          banner.remove();
+        };
+        banner.appendChild(close);
+        document.body.appendChild(banner);
+        document.body.style.paddingTop = banner.offsetHeight + 'px';
+      })();
+    </script>
   </body>
 
 </html>
